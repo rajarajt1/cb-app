@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Chivo:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap');
+
+:root {
+  --bg-color: #fdfaf5;
+  --text-color: #1d2430;
+  --muted-color: #5f6777;
+  --border-color: #d9d5cb;
+  --accent-soft: #f8ecd6;
+  --accent-strong: #c24e2d;
+  --body-font: 'Chivo', 'Segoe UI', sans-serif;
+  --heading-font: 'Space Grotesk', 'Trebuchet MS', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at 8% 0%, #f6ecdd 0%, transparent 42%),
+    radial-gradient(circle at 92% 30%, #d9effa 0%, transparent 45%),
+    var(--bg-color);
+  color: var(--text-color);
+  font-family: var(--body-font);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--heading-font);
+}
+
+p,
+li {
+  line-height: 1.5;
+}
+
+a {
+  color: #17456f;
+}
